@@ -1,3 +1,5 @@
+MORPHOLOGICAL CHART
+
 | Function | Option 1 | Option 2 | Option 3 | Option 4 |
 | --- | --- | --- | --- | --- |
 | Two animals can feed at once | Single outlet with a division in between | Dual outlets: feed from two opposite-side trays | Two circular bowls divided into sections | Two separate bowls side by side |
