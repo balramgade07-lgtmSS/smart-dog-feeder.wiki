@@ -1,0 +1,4 @@
+- [NEED STATEMENT](https://github.com/balramgade07-lgtmSS/smart-dog-feeder/wiki/NEED-STATEMENT)
+- [PROBLEM DEFINATION](https://github.com/balramgade07-lgtmSS/smart-dog-feeder/wiki/PROBLEM-DEFINATION)
+- [CONCEPT SELECTION](https://github.com/balramgade07-lgtmSS/smart-dog-feeder/wiki/CONCEPT-SELECTION)
+- [CAPSTONE PROJECT](https://github.com/balramgade07-lgtmSS/smart-dog-feeder/wiki/CAPSTONE-PROJECT)
